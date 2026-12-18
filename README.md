@@ -1,0 +1,14 @@
+# BBS Meppen – HTML-Lernanwendungen für LearningView
+
+Herr Möhlenkamp (MÖHLJ) · Jeder Kurs liegt in einem eigenen Ordner:
+`https://moehlenkampjonas.github.io/bbs-kurse/<kurs-id>/`
+
+Eingaben bleiben nur auf dem jeweiligen Gerät gespeichert. Keine Schülerdaten, Klausuren oder Lehrkraftfassungen in diesem Projekt.
+
+## Kurse
+
+- (noch keine)
+
+## Ältere Kurse (eigene Projekte)
+
+- [Letzter Schultag MZE 4 – Rückblick und Feedback](https://moehlenkampjonas.github.io/mze-letzter-schultag/feedback.html) · [Jeopardy](https://moehlenkampjonas.github.io/mze-letzter-schultag/jeopardy.html)
