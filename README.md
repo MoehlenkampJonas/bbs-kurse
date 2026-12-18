@@ -7,7 +7,7 @@ Eingaben bleiben nur auf dem jeweiligen Gerät gespeichert. Keine Schülerdaten,
 
 ## Kurse
 
-- (noch keine)
+- [MZE 4 · Letzter Schultag – Rückblick, Zukunft, Feedback](https://moehlenkampjonas.github.io/bbs-kurse/mze4-letzter-schultag/)
 
 ## Ältere Kurse (eigene Projekte)
 
