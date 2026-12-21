@@ -8,6 +8,7 @@ Eingaben bleiben nur auf dem jeweiligen Gerät gespeichert. Keine Schülerdaten,
 ## Kurse
 
 - [MZE 3 · LF 11 · Industrieroboter – Welcher Roboter belädt unsere Zelle?](https://moehlenkampjonas.github.io/bbs-kurse/mze3-industrieroboter/)
+- [MZE 2 · LF 5 · Prüfen von Längen – Arbeitsblatt (PDF)](https://moehlenkampjonas.github.io/bbs-kurse/mze2-pruefen-laengen/Arbeitsblatt_Pruefen_von_Laengen.pdf)
 - [MZE 4 · Letzter Schultag – Rückblick, Zukunft, Feedback](https://moehlenkampjonas.github.io/bbs-kurse/mze4-letzter-schultag/)
 
 ## Ältere Kurse (eigene Projekte)
