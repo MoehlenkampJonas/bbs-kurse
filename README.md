@@ -12,6 +12,7 @@ Eingaben bleiben nur auf dem jeweiligen Gerät gespeichert. Keine Schülerdaten,
 - [TSP 1 · Projektmanagement · Projektsteuerung – Arbeitsblatt (PDF)](https://moehlenkampjonas.github.io/bbs-kurse/tsp1-projektsteuerung/Arbeitsblatt_Projektsteuerung.pdf)
 - [TSP 1 · Projektmanagement · Zusatzblatt Engpass (PDF)](https://moehlenkampjonas.github.io/bbs-kurse/tsp1-projektsteuerung/Zusatzblatt_Engpass.pdf)
 - [MZE 4 · Letzter Schultag – Rückblick, Zukunft, Feedback](https://moehlenkampjonas.github.io/bbs-kurse/mze4-letzter-schultag/)
+- [SCHILF Metalltechnik · Plasmaschneidanlage – Von der Idee zum Blechteil](https://moehlenkampjonas.github.io/bbs-kurse/schilf-plasma/) · [Sicherheitsquiz](https://moehlenkampjonas.github.io/bbs-kurse/schilf-plasma/sicherheit.html)
 
 ## Ältere Kurse (eigene Projekte)
 
